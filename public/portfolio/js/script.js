@@ -20,7 +20,7 @@ const portfolioLinks = {
   github: "https://github.com/kusumaramisetty00-byte",
   linkedin: "https://linkedin.com/in/ramisetty-kusuma-495777330",
   email: "kusumaramisetty00@gmail.com",
-  resume: "assets/Kusuma_Ramisetty_Resume.pdf",
+  resume: "/__l5e/assets-v1/438c33f9-2737-4111-991b-3704b4ec83c9/Ramisetty_Kusuma_Resume.pdf",
 };
 
 /* =========== CONFIG: skills =========== */
